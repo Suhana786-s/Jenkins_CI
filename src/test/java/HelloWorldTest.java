@@ -3,7 +3,7 @@ import static org.junit.Assert.*;
 public class HelloWorldTest {
     @Test
     public void testMessage() {
-        String msg = "Hello";
+        String msg = "Hii";
         assertEquals("Hello", msg);
     }
 }
